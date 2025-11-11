@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot GPT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div id="chat-container">
+        <div id="chat-box">
+            </div>
+
+        <div id="image-preview-container">
+            <img id="image-preview" src="" alt="Image preview"/>
+            <button id="remove-image-button">&times;</button>
+        </div>
+
+        <div id="input-area">
+            <button id="attach-button" aria-label="Đính kèm ảnh">
+                <i class="fas fa-paperclip"></i>
+            </button>
+            <input type="file" id="image-input" accept="image/*" style="display: none;">
+            
+            <input type="text" id="message-input" placeholder="Nhập tin nhắn...">
+            <button id="send-button">Gửi</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
